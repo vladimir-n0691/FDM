@@ -1,26 +1,47 @@
-# Angular specific
-/dist/
-/out-tsc/
-/tmp/
-/coverage/
-/e2e/test-output/
-/.angular/
-.angular/
+# Зависимости проекта
+node_modules/
 
-# Node modules and dependency files
-/node_modules/
-
-# Environment files
-/.env
-
-# Angular CLI and build artefacts
-/.angular-cli.json
-/.ng/
-
-# TypeScript cache
-*.tsbuildinfo
+# Папки для сборки
+dist/
+build/
 
 # Logs
+logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Файлы окружения (переменные)
+.env
+.env.development
+
+# Настройки редактора
+.vscode/
+.vs/
+*.code-workspace
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Системные и временные файлы
+.DS_Store
+Thumbs.db
+*.log*
+
+# Сгенерированные файлы
+dist/**/*
+build/**/*
+dist-ssr
+*.local
+
+# Исходные карты TypeScript (source maps)
+*.map

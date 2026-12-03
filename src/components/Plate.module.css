@@ -1,0 +1,75 @@
+.container {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  border: 1px solid #dedede;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-style: italic;
+}
+
+.plate {
+  position: absolute;
+  top: 26px;
+  left: 20px;
+  width: 75px;
+  height: 250px;
+  border: 0.8px solid #b82c2c;
+  box-sizing: border-box;
+}
+
+.axis {
+  position: absolute;
+  top: 124px;
+  left: 0;
+  width: 155px;
+  height: 1px;
+  background-color: #000000;
+}
+
+.axis::after {
+  content: '';
+  position: absolute;
+  right: -1px;
+  top: -3.5px;
+  width: 0;
+  height: 0;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 8px solid #000000;
+}
+
+.labelLeft {
+  position: absolute;
+  top: 2px;
+  left: 4px;
+}
+
+.labelRight {
+  position: absolute;
+  top: 2px;
+  left: 100px;
+}
+
+.labelLength {
+  position: absolute;
+  top: 155px;
+  left: 100px;
+}
+
+.labelOrigin {
+  position: absolute;
+  top: 155px;
+  left: 8px;
+}
+
+.caption {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-style: normal;
+  font-size: 13px;
+  color: #666666;
+}
