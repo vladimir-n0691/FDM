@@ -1,6 +1,10 @@
 # Зависимости проекта
 node_modules/
 
+# Папки для сборки
+dist/
+build/
+
 # Logs
 logs
 *.log
@@ -34,6 +38,8 @@ Thumbs.db
 *.log*
 
 # Сгенерированные файлы
+dist/**/*
+build/**/*
 dist-ssr
 *.local
 
