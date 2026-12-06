@@ -8,7 +8,7 @@ Heat transfer through an infinite flat plate or an insulated rod is analyzed (Fi
 
 <img width="225" height="300" alt="image_67fc649f" src="https://github.com/user-attachments/assets/fffa45ef-8f8b-4473-b23e-0ccd5d2c7d77" />
 
-The temperature will vary only in directions perpendicular to the boundary of the plate. If the X-axis is oriented as shown in Fig. 1, then the temperature can be considered constant in the Y and Z directions. We also assume that the thermophysical properties are independent of temperature. The differential equation:
+The temperature will vary only in directions perpendicular to the boundary of the plate. The X-axis is oriented as shown in Fig. 1, the temperature is constant in the Y and Z directions. The thermophysical properties are independent of temperature. The differential equation:
 
 <img width="213" height="50" alt="image" src="https://github.com/user-attachments/assets/86526b94-66b9-41a0-b64d-f4c14bb1f0ef" />
 

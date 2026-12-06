@@ -4,9 +4,11 @@ import {
   Card,
   CardContent,
   CardMedia,
+  Link,
   TextField,
   Typography,
 } from '@mui/material';
+
 
 import Heatmap, { type HeatmapProps } from './components/Heatmap';
 import LineChart, { type LineChartProps } from './components/LineChart';
@@ -153,6 +155,22 @@ function App() {
           <Heatmap {...chartData.heatmap} />
         </>
       )}
+
+      <Link
+        href="https://github.com/vladimir-n0691/FDM"
+        rel="noopener noreferrer"
+        underline="hover"
+      >
+        <span>GitHub repository</span>
+      </Link>
+
+      <Link
+        href="https://www.linkedin.com/in/vnikitin91"
+        rel="noopener noreferrer"
+        underline="hover"
+      >
+        <span>LinkedIn</span>
+      </Link>
     </div>
   );
 }
